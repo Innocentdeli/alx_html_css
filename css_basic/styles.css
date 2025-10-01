@@ -1,0 +1,79 @@
+/* Style the logo */
+.logo {
+    font-size: 1.8rem;   /* bigger size */
+    color: #ffd700;      /* gold */
+    font-weight: bold;
+    margin-right: 1rem;
+  }
+  
+  /* Navigation */
+  header ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0;
+    margin: 0;
+  }
+  
+  header li {
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Make active link different */
+  header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  header a:hover {
+    color: #ffd700;
+  }
+  
+  header a.active {
+    color: #ffd700;
+    border-bottom: 2px solid #ffd700;
+  }
+  
+  /* Article customization */
+  article h1, article h2, article h3 {
+    color: #333;
+    margin-bottom: 0.5rem;
+  }
+  
+  article p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+  
+  article table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+  }
+  
+  article th, article td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+  }
+  
+  article th {
+    background: #f0f0f0;
+  }
+  
+  /* Footer */
+  footer {
+    font-size: 0.9rem;
+  }
+  
+  footer a {
+    color: #ffd700;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
+  
